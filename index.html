@@ -9,56 +9,101 @@
 </head>
 <body>
 
-  <main class="login-card" id="loginPage">
-    <div class="flower">✿</div>
+  <!-- LOGIN -->
+  <main class="login-page" id="loginPage">
+    <div class="login-card">
+      <div class="flower">✿</div>
+      <h1>Dear Diary</h1>
+      <p class="subtitle">A little place for your memories ♡</p>
 
-    <h1>Dear Diary</h1>
-    <p class="subtitle">A little place for your memories ♡</p>
+      <div class="welcome">
+        Welcome to your little world!
+      </div>
 
-    <div class="welcome">
-      Welcome to your little world!
+      <label for="username">Your name</label>
+      <input id="username" type="text"
+        placeholder="Enter your name...">
+
+      <label for="password">Password</label>
+      <input id="password" type="password"
+        placeholder="Enter your password...">
+
+      <p class="hint">Hint: A little secret is waiting for you ♡</p>
+
+      <button onclick="login()">Let's begin ♡</button>
+
+      <p class="footer">Made with love and little memories.</p>
     </div>
-
-    <label for="username">Your name</label>
-    <input id="username" type="text"
-      placeholder="Enter your name...">
-
-    <label for="password">Password</label>
-    <input id="password" type="password"
-      placeholder="Enter your password...">
-
-    <p class="hint">Hint: A little secret is waiting for you ♡</p>
-
-    <button onclick="login()">Let's begin ♡</button>
-
-    <p class="footer">Made with love and little memories.</p>
   </main>
 
-  <main class="home-card hidden" id="homePage">
-    <div class="flower">✿</div>
-    <h1>Welcome back, <span id="playerName"></span> ♡</h1>
-    <p class="subtitle">It's nice to see you again.</p>
+  <!-- HOME -->
+  <main class="home-page hidden" id="homePage">
 
-    <div class="welcome">
-      Have a lovely day!
-    </div>
+    <header class="navbar">
+      <div class="brand">Dear Diary <span>♡</span></div>
+      <div class="nav-note">Your little world ✿</div>
+    </header>
 
-    <h3>Today's little reminder</h3>
-    <p>Don't forget to smile today. ♡</p>
+    <section class="dashboard">
 
-    <div class="menu">
-      <button onclick="showMessage('My Diary')">
-        📖 My Diary
-      </button>
-      <button onclick="showMessage('My Mail')">
-        ✉ My Mail
-      </button>
-      <button onclick="showMessage('Archive')">
-        🌷 Archive
-      </button>
-    </div>
+      <div class="greeting">
+        <p class="small-title">A BEAUTIFUL DAY BEGINS</p>
+        <h2>Hello, <span id="playerName"></span> ♡</h2>
+        <p>Welcome back to your little world.</p>
+      </div>
 
-    <p class="footer">Your memories are precious.</p>
+      <div class="daily-card">
+        <div class="daily-icon">☀</div>
+        <div>
+          <h3>Today's Reminder</h3>
+          <p>You deserve a lovely day!</p>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <h3>Explore your world</h3>
+        <span>✿</span>
+      </div>
+
+      <div class="feature-grid">
+
+        <button class="feature diary" onclick="showMessage('My Diary')">
+          <span class="feature-icon">📖</span>
+          <strong>My Diary</strong>
+          <small>Your precious memories</small>
+        </button>
+
+        <button class="feature mail" onclick="showMessage('My Mail')">
+          <span class="feature-icon">✉️</span>
+          <strong>My Mail</strong>
+          <small>Letters just for you</small>
+        </button>
+
+        <button class="feature archive" onclick="showMessage('Archive')">
+          <span class="feature-icon">🗂️</span>
+          <strong>Archive</strong>
+          <small>Little things from the past</small>
+        </button>
+
+        <button class="feature profile" onclick="showMessage('My Profile')">
+          <span class="feature-icon">🌷</span>
+          <strong>My Profile</strong>
+          <small>A little about me</small>
+        </button>
+
+      </div>
+
+      <div class="note-card">
+        <div class="note-decoration">♡</div>
+        <h3>A little note</h3>
+        <p>Every day is a new page of your story.</p>
+      </div>
+
+      <footer>
+        Made with love ♡
+      </footer>
+
+    </section>
   </main>
 
   <script src="script.js"></script>
