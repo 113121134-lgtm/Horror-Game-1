@@ -5,35 +5,44 @@
 
 body {
   margin: 0;
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  color: #79596b;
+  background: #fff8f5;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* LOGIN */
+
+.login-page {
   min-height: 100vh;
   display: flex;
-  justify-content: center;
   align-items: center;
-  padding: 20px;
-  font-family: "Arial", sans-serif;
+  justify-content: center;
+  padding: 22px;
   background: linear-gradient(
     135deg,
     #fce4ec,
     #fff3e8,
     #f5e6f5
   );
-  color: #765568;
 }
 
-.login-card,
-.home-card {
+.login-card {
   width: 100%;
-  max-width: 420px;
-  padding: 35px 28px;
+  max-width: 410px;
+  padding: 36px 28px;
+  text-align: center;
   background: #fffaf8;
   border-radius: 25px;
-  text-align: center;
-  box-shadow: 0 10px 35px #d8a9bd55;
+  box-shadow: 0 12px 40px #d8a9bd44;
 }
 
 .flower {
   font-size: 42px;
-  color: #e7a6c0;
+  color: #d99ab5;
 }
 
 h1 {
@@ -49,11 +58,10 @@ h1 {
 }
 
 .welcome {
+  background: #fcebf0;
   padding: 15px;
-  background: #fce9ef;
-  border-radius: 15px;
-  margin-bottom: 25px;
-  color: #bd819b;
+  border-radius: 14px;
+  margin-bottom: 24px;
 }
 
 label {
@@ -68,13 +76,8 @@ input {
   padding: 14px;
   border: 1px solid #efd6e0;
   border-radius: 12px;
-  background: #fff;
+  background: white;
   font-size: 14px;
-  outline: none;
-}
-
-input:focus {
-  border-color: #d69bb5;
 }
 
 .hint {
@@ -83,20 +86,14 @@ input:focus {
   margin: 15px 0;
 }
 
-button {
+.login-card button {
   width: 100%;
+  padding: 14px;
   border: none;
   border-radius: 13px;
-  padding: 14px;
-  margin-top: 10px;
   background: #eab8cc;
   color: white;
   font-size: 15px;
-  cursor: pointer;
-}
-
-button:hover {
-  background: #d99db8;
 }
 
 .footer {
@@ -105,10 +102,204 @@ button:hover {
   margin-top: 25px;
 }
 
-.hidden {
-  display: none;
+/* HOME */
+
+.home-page {
+  min-height: 100vh;
+  background: #fffaf7;
 }
 
-.menu {
-  margin-top: 20px;
+.navbar {
+  background: #f8e4eb;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f1dce5;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: bold;
+  color: #bd7d98;
+}
+
+.brand span {
+  color: #e3a6bd;
+}
+
+.nav-note {
+  font-size: 11px;
+  color: #b78da1;
+}
+
+.dashboard {
+  width: 100%;
+  max-width: 760px;
+  padding: 30px 20px;
+  margin: auto;
+}
+
+.greeting {
+  margin-bottom: 25px;
+}
+
+.small-title {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #c99aab;
+}
+
+.greeting h2 {
+  font-size: 27px;
+  color: #b97895;
+  margin: 12px 0;
+}
+
+.greeting p:last-child {
+  font-size: 13px;
+  color: #ad929e;
+}
+
+.daily-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: #fcecf0;
+  border-radius: 18px;
+  margin-bottom: 32px;
+}
+
+.daily-icon {
+  font-size: 32px;
+}
+
+.daily-card h3 {
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+.daily-card p {
+  font-size: 12px;
+  margin: 0;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.section-heading h3 {
+  font-size: 17px;
+}
+
+.section-heading span {
+  color: #d69bb5;
+  font-size: 22px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.feature {
+  min-width: 0;
+  min-height: 145px;
+  padding: 18px 12px;
+  border: none;
+  border-radius: 18px;
+  text-align: left;
+  color: #79596b;
+  cursor: pointer;
+}
+
+.feature-icon {
+  display: block;
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.feature strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.feature small {
+  display: block;
+  font-size: 10px;
+}
+
+.diary {
+  background: #fff0e9;
+}
+
+.mail {
+  background: #f2eaf5;
+}
+
+.archive {
+  background: #f8f0df;
+}
+
+.profile {
+  background: #eaf1e9;
+}
+
+.feature:active {
+  transform: scale(0.97);
+}
+
+.note-card {
+  position: relative;
+  overflow: hidden;
+  margin-top: 25px;
+  padding: 22px;
+  background: #fcecf0;
+  border-radius: 18px;
+}
+
+.note-card h3 {
+  font-size: 15px;
+}
+
+.note-card p {
+  font-size: 12px;
+}
+
+.note-decoration {
+  position: absolute;
+  right: 18px;
+  top: 12px;
+  font-size: 30px;
+  color: #e1b2c5;
+}
+
+.home-page footer {
+  text-align: center;
+  padding: 30px 0;
+  color: #c6a9b7;
+  font-size: 11px;
+}
+
+/* LARGER SCREENS */
+
+@media (min-width: 600px) {
+  .dashboard {
+    padding-top: 45px;
+  }
+
+  .feature-grid {
+    gap: 18px;
+  }
+
+  .feature {
+    min-height: 165px;
+    padding: 24px;
+  }
 }
