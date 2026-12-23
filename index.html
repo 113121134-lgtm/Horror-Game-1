@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dear Diary ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="login-card" id="loginPage">
+    <div class="flower">✿</div>
+
+    <h1>Dear Diary</h1>
+    <p class="subtitle">A little place for your memories ♡</p>
+
+    <div class="welcome">
+      Welcome to your little world!
+    </div>
+
+    <label for="username">Your name</label>
+    <input id="username" type="text"
+      placeholder="Enter your name...">
+
+    <label for="password">Password</label>
+    <input id="password" type="password"
+      placeholder="Enter your password...">
+
+    <p class="hint">Hint: A little secret is waiting for you ♡</p>
+
+    <button onclick="login()">Let's begin ♡</button>
+
+    <p class="footer">Made with love and little memories.</p>
+  </main>
+
+  <main class="home-card hidden" id="homePage">
+    <div class="flower">✿</div>
+    <h1>Welcome back, <span id="playerName"></span> ♡</h1>
+    <p class="subtitle">It's nice to see you again.</p>
+
+    <div class="welcome">
+      Have a lovely day!
+    </div>
+
+    <h3>Today's little reminder</h3>
+    <p>Don't forget to smile today. ♡</p>
+
+    <div class="menu">
+      <button onclick="showMessage('My Diary')">
+        📖 My Diary
+      </button>
+      <button onclick="showMessage('My Mail')">
+        ✉ My Mail
+      </button>
+      <button onclick="showMessage('Archive')">
+        🌷 Archive
+      </button>
+    </div>
+
+    <p class="footer">Your memories are precious.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
